@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Simple lyric/music note silhouette for notification bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,3L1,9L12,15L23,9L12,3Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M1,15L12,21L23,15M1,12L12,18L23,12"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:fillAlpha="0"/>
+</vector>

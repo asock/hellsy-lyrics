@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    hellsy-lyrics only talks to HTTPS endpoints.
+    No cleartext traffic allowed.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <!-- LRCLIB and lyrics.ovh — standard HTTPS, no pinning needed -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">lrclib.net</domain>
+        <domain includeSubdomains="true">api.lyrics.ovh</domain>
+    </domain-config>
+</network-security-config>
